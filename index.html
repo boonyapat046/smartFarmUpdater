@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Smart Farm Updater</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500&display=swap');
+
+    * {
+      box-sizing: border-box;
+      font-family: 'Kanit', sans-serif;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #f0fdf4;
+    }
+
+    .container {
+      background-color: white;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+      width: 350px;
+      text-align: center;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 10px;
+      border: 1px solid #bbf7d0;
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background-color: #22c55e;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background-color: #16a34a;
+    }
+
+    #displayArea {
+      margin-top: 20px;
+      font-size: 14px;
+      color: #333;
+      text-align: left;
+      background: #f8fafc;
+      padding: 15px;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h2>อัปเดตบ่อกุ้งก้ามกราม 🦐</h2>
+    <input type="number" id="newWeight" placeholder="น้ำหนักเฉลี่ยใหม่ (กรัม)">
+    <input type="number" id="newPh" placeholder="ค่า pH น้ำล่าสุด">
+
+    <button onclick="updatePondData()">อัปเดตข้อมูล</button>
+
+    <div id="displayArea">
+      รอการอัปเดตข้อมูล...
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
